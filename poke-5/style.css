@@ -1,0 +1,44 @@
+* {
+  box-sizing: border-box;
+}
+
+
+.background {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background-image: url(img/bg.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+img {
+  padding: 30px;
+  width: 300px;
+  min-width: 30%;
+  height: auto;
+  display: block;
+  margin-right: auto;
+}
+
+#pokemon-list {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  padding: 0;
+  list-style: none;
+}
+
+#pokemon-list li {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+  background: #f1f1f1;
+}
+
+#pokemon-list img {
+  max-width: 100%;
+  height: auto;
+
+}
